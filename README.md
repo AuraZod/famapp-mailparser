@@ -12,7 +12,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
 <br/>
-<img src="../../assets/mailparser_banner.png" width="100%" alt="famapp-mailparser Illustration" />
+<img src="assets/mailparser_banner.png" width="100%" alt="famapp-mailparser Illustration" />
 
 </div>
 
